@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✨ Daily Planner</h1>
+
+    <div class="input-section">
+
+        <input type="text" id="taskInput" placeholder="Enter Task">
+
+        <input type="time" id="taskTime">
+
+        <textarea id="taskNote" placeholder="Extra Note"></textarea>
+
+        <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+    <div class="progress">
+        <span id="completed">0</span> /
+        <span id="total">0</span> Completed
+    </div>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
